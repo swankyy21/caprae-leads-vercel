@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import Dashboard from "./components/Dashboard";
 import UploadView from "./components/UploadView";
 import LeadTable from "./components/LeadTable";
@@ -55,6 +56,7 @@ export default function App() {
           <LeadDetail lead={selectedLead} onBack={() => setView("dashboard")} />
         )}
       </main>
+      <Analytics />
     </div>
   );
 }
